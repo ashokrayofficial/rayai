@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ray Ai - Tech & AI Hub</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #0f172a; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+        }
+        .box { 
+            background: #1e293b; 
+            padding: 20px; 
+            border-radius: 14px; 
+            display: inline-block; 
+            max-width: 90%; 
+            margin-top: 25px; 
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3); 
+            border: 1px solid #334155;
+        }
+        img { 
+            width: 100%; 
+            max-width: 350px; 
+            border-radius: 10px; 
+            height: auto; 
+        }
+        /* Stylish Ray Ai Heading Look */
+        h1 {
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: #38bdf8; /* Tech Cyan Color */
+            text-shadow: 0 0 10px rgba(56, 189, 248, 0.5), 0 0 20px rgba(56, 189, 248, 0.3);
+            margin-bottom: 5px;
+        }
+        button { 
+            background: #0070f3; 
+            color: white; 
+            border: none; 
+            padding: 12px 24px; 
+            border-radius: 6px; 
+            cursor: pointer; 
+            margin-top: 15px; 
+            font-weight: bold; 
+            font-size: 16px; 
+            transition: 0.2s;
+        }
+        button:active {
+            background: #0056b3;
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Aapka Stylish Text Title -->
+    <h1>Ray Ai</h1>
+    
+    <div class="box">
+        <!-- Aapki uploaded photo yahan dikhegi -->
+        <img src="ai-image.jpg" alt="AI Generated Image">
+        
+        <h3>Cyberpunk City Prompt</h3>
+        <p id="promptText">"Futuristic cyberpunk city, neon lights, hyper realistic, 8k resolution"</p>
+        
+        <!-- Yeh button prompt ko ek click me copy kar dega -->
+        <button onclick="navigator.clipboard.writeText(document.getElementById('promptText').innerText); alert('Prompt Copy Ho Gaya!');">
+            Copy Prompt
+        </button>
+    </div>
+
+</body>
+</html>
